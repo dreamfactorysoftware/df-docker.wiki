@@ -8,7 +8,7 @@
 
 4. Add, commit, and push your changes to your branch.
 
-5. Once the branch has been merged to master (Dockerhub)[https://hub.docker.com/repository/docker/dreamfactorysoftware/dreamfactory/general] will automatically build and test the changes. This may take a few minutes so continue with the steps below and it should be finished by step 8.
+5. Once the branch has been merged to master [Dockerhub](https://hub.docker.com/repository/docker/dreamfactorysoftware/dreamfactory/general) will automatically build and test the changes. This may take a few minutes so continue with the steps below and it should be finished by step 8.
 
 6. Create a tagged release on [Github](https://github.com/dreamfactorysoftware/df-docker/releases/new)
 
