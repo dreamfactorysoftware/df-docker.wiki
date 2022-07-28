@@ -8,23 +8,15 @@
 
 4. Add, commit, and push your changes to your branch.
 
-5. Once the branch has been merged to master, [Dockerhub](https://hub.docker.com/repository/docker/dreamfactorysoftware/dreamfactory/general) will automatically build and test the changes. This may take a few minutes so continue with the steps below and it should be finished by step 8.
-
-6. Create a tagged release on [Github](https://github.com/dreamfactorysoftware/df-docker/releases/new)
+5. Once the branch has been merged to master, create a tagged release on [Github](https://github.com/dreamfactorysoftware/df-docker/releases/new)
 
 7. Make the Tag version and Release title identical then publish the release.
 
-8. When the build passes clone the image from Dockerhub:
-`docker pull dreamfactorysoftware/dreamfactory`
+8. Dockerhub no longer has automated builds on the free tier. So you will need to do this manually yourself from your computer. Build a new image with `docker build -t dreamfactorysoftware/dreamfactory:<TAG>`
 
-9. List the images to obtain the image id:
-`docker images`
+Full example `docker build -t dreamfactorysoftware/dreamfactory:4.12.0`
 
-10. Tag the image:
-`docker tag <image_id> dreamfactorysoftware/dreamfactory:<image_tag>`
-Full example `docker tag d2e8057f3349 dreamfactorysoftware/dreamfactory:4.3.1`
-
-11. Push the image to Dockerhub:
-`docker push dreamfactorysoftware/dreamfactory`
+9. Push the image to Dockerhub:
+`docker push dreamfactorysoftware/dreamfactory:<TAG>`
 
 This will now make the tagged release available in Dockerhub and Github.
