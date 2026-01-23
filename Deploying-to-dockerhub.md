@@ -12,11 +12,11 @@
 
 7. Make the Tag version and Release title identical then publish the release.
 
-8. Dockerhub no longer has automated builds on the free tier. So you will need to do this manually yourself from your computer. Build a new image with `docker build -t dreamfactorysoftware/dreamfactory:<TAG> .`
+8. Dockerhub no longer has automated builds on the free tier. So you will need to do this manually yourself from your computer. Build a new image with `docker build -t dreamfactorysoftware/df-docker:<TAG> .`
 
-Full example `docker build -t dreamfactorysoftware/dreamfactory:6.1.1 .`
+Full example `docker build -t dreamfactorysoftware/df-docker:6.1.1 .`
 
 9. Push the image to Dockerhub:
-`docker push dreamfactorysoftware/dreamfactory:<TAG>`
+`docker push dreamfactorysoftware/df-docker:<TAG>`
 
 This will now make the tagged release available in Dockerhub and Github.
